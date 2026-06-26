@@ -1,0 +1,56 @@
+# Build artifacts
+*.o
+*.obj
+*.exe
+*.out
+*.so
+*.a
+*.dll
+*.lib
+*.dylib
+*.dSYM
+
+# Build directories
+build/
+obj/
+bin/
+lib/
+dist/
+out/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+
+# Editor / temp files
+*.bak
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Debug
+*.pdb
+*.ilk
+
+# Documentation build artifacts
+docs/_build/
+docs/html/
+docs/latex/
+
+# Python cache (for notebooks/)
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Valgrind / profiling
+callgrind.out.*
+massif.out.*
+cachegrind.out.*
