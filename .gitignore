@@ -54,3 +54,7 @@ __pycache__/
 callgrind.out.*
 massif.out.*
 cachegrind.out.*
+
+nul
+
+...
